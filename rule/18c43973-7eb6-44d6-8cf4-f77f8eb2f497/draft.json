@@ -1,0 +1,169 @@
+{
+ "entityType": "rule",
+ "category": "decisionTable",
+ "data": {
+  "createdAt": "2025-11-18T06:13:24.12Z",
+  "updatedAt": "2025-11-18T06:14:13.275076Z",
+  "isDeleted": false,
+  "testedAt": "2025-11-18T06:14:13.274Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "18c43973-7eb6-44d6-8cf4-f77f8eb2f497",
+  "name": "Test1NoBranch",
+  "commitId": "commit-1d89e9af-fd6d-4aa1-b7a7-26c693c323f8",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-11-18 06:13:24",
+   "timeStamp": "2025-11-18T06:13:24.120180991Z"
+  },
+  "customInput": {
+   "name": {
+    "name": "name",
+    "dataType": "string",
+    "attribute": "name",
+    "sourceType": "dataSet",
+    "executedValue": "email@email.com"
+   }
+  },
+  "decisionTable": {
+   "rows": {
+    "rule_01": {
+     "nextId": "g_DR5Fl4",
+     "isEnabled": true
+    },
+    "g_DR5Fl4": {
+     "prevId": "rule_01",
+     "isEnabled": true
+    }
+   },
+   "properties": {
+    "rule_03": {
+     "type": "simpleCondition"
+    }
+   },
+   "firstRow": "rule_01",
+   "firstProperty": "rule_03"
+  },
+  "action": {
+   "then": {
+    "actionNode": {
+     "actionData_action_1": {
+      "name": "action_1",
+      "connectorId": "37a593be-f022-42f0-8f52-cc5d837189c7",
+      "entity": "",
+      "entityId": "",
+      "config": {
+       "headers": [],
+       "settings": {
+        "cache": {
+         "cacheKeys": "",
+         "enabled": false,
+         "duration": {
+          "unit": "d",
+          "value": 0
+         }
+        }
+       },
+       "queryParams": [],
+       "path": "/posts/2",
+       "query": "",
+       "method": "GET"
+      }
+     }
+    },
+    "firstActionNode": "actionData_action_1"
+   },
+   "else": {
+    
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_03": {
+     "sourceType": "customInput",
+     "dataType": "string",
+     "nodeType": "params",
+     "attribute": "name",
+     "siblingIndex": 1
+    },
+    "c_CtkFD2": {
+     "name": "Any",
+     "operator": "any",
+     "dataType": "string",
+     "nodeType": "condition",
+     "parent": "g_DR5Fl4",
+     "leftNode": [
+      "rule_03"
+     ],
+     "siblingIndex": 1
+    },
+    "g_DR5Fl4": {
+     "operator": "and",
+     "nodeType": "group",
+     "children": [
+      "c_CtkFD2"
+     ],
+     "siblingIndex": 1
+    },
+    "rhs_WVyapm": {
+     "sourceType": "dataSet",
+     "dataType": "string",
+     "nodeType": "params",
+     "attribute": "name",
+     "parent": "rule_02",
+     "siblingIndex": 1
+    },
+    "rule_01": {
+     "operator": "and",
+     "nodeType": "group",
+     "children": [
+      "rule_02"
+     ],
+     "siblingIndex": 1
+    },
+    "rule_02": {
+     "value": "",
+     "operator": "eq",
+     "dataType": "string",
+     "nodeType": "condition",
+     "parent": "rule_01",
+     "leftNode": [
+      "rule_03"
+     ],
+     "rightNode": [
+      "rhs_WVyapm"
+     ],
+     "siblingIndex": 1
+    }
+   }
+  },
+  "firstCustomInput": "name",
+  "description": "",
+  "policy": "first",
+  "version": "draft",
+  "type": "decisionTable",
+  "dataSetId": "d3506595-79f0-4ad0-aedb-365f2485f1ee",
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  },
+  "isDemo": false,
+  "schemaVersion": "0.1.1"
+ }
+}
